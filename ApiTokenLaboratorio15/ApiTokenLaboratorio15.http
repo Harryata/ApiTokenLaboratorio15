@@ -1,0 +1,6 @@
+@ApiTokenLaboratorio15_HostAddress = http://localhost:5252
+
+GET {{ApiTokenLaboratorio15_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
